@@ -15,7 +15,7 @@ main { display: flex; flex-direction: column; }
 #papers { order: 1; }
 section.cv-only { order: 2; }
 header, .skip, footer, .portrait, .bio, img, .featured img, .links, .web-only,
-.scholar, .external, .filters:not([hidden]), .featured .venue { display: none; }
+.scholar, .external, .filters:not([hidden]) { display: none; }
 #papers article[hidden] { display: grid; }
 #papers .contribution { display: none; }
 #top { display: block; padding: 0; text-align: center; }
@@ -39,6 +39,7 @@ article + article { border: none; padding: 0; margin-top: 6pt; }
 .label span { padding: 0; background: none; }
 article p:not(:first-child, .meta), article .meta, #papers p, #papers p.venue { margin-top: 1pt; }
 article .meta, #papers p, #papers p.venue { font-size: 9pt; }
+#papers article + article { margin-top: 5pt; }
 #papers .venue { font-style: italic; }
 section.cv-only { font-size: 9pt; }
 section.cv-only p:nth-of-type(2) { margin-top: 4pt; }
