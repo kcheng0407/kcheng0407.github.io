@@ -73,5 +73,17 @@
     window.addEventListener("scroll", updateSection, { passive: true });
     window.addEventListener("hashchange", updateSection);
     window.addEventListener("resize", updateSection);
+
+    // Only count visits to the published home page.
+    const map = document.querySelector(".visitor-map");
+    if (map && location.origin === "https://kcheng0407.github.io" &&
+        ["/", "/index.html"].includes(location.pathname)) {
+      const image = map.querySelector("img");
+      image.addEventListener("load", () => {
+        map.hidden = false;
+        updateSection();
+      }, { once: true });
+      image.src = image.dataset.src;
+    }
   });
 })();
