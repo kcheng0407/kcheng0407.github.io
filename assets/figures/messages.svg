@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 104">
+  <title>Agents contribute messages to a shared answer</title>
+  <rect width="176" height="104" fill="#f4f1fb"/>
+  <defs>
+    <g id="message">
+      <circle cx="23" r="9" fill="currentColor"/>
+      <circle cx="23" cy="-2.5" r="2.6" fill="white"/>
+      <path d="M18.5 4Q23-3 27.5 4Z" fill="white"/>
+      <path d="M43-10h28q5 0 5 5V4q0 5-5 5H43q-5 0-5-5V2l-4-3 4-2v-2q0-5 5-5Z" fill="white" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M46-3h21m-21 6h13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <use href="#message" y="23" color="#7957ba"/>
+  <use href="#message" y="52" color="#3976bd"/>
+  <use href="#message" y="81" color="#259391"/>
+  <g stroke-width="1.7" fill="none" stroke-linecap="round">
+    <path d="M81 23C110 23 95 52 122 52" stroke="#9882cd"/>
+    <path d="M81 81C110 81 95 52 122 52" stroke="#52aaa9"/>
+    <path d="M81 52h40l-5-4m5 4-5 4" stroke="#5072ad"/>
+  </g>
+  <rect x="127" y="33" width="34" height="38" rx="7" fill="#fff" stroke="#624b9b" stroke-width="1.5"/>
+  <path d="M135 42h18m-18 5h13" stroke="#c0b5dd" stroke-width="2" stroke-linecap="round"/>
+  <path d="m137 58 5 5 9-10" stroke="#624b9b" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

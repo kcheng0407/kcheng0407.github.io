@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>禾 · He-Kai Cheng</title>
+  <rect width="64" height="64" rx="14" fill="#183758"/>
+  <path fill="#7ee2cf" d="M43 7q4 1 6 7-17 5-34 5l-2-4Q31 12 43 7Z"/>
+  <g fill="#fff">
+    <path d="M28 17l8-1-1 39-6 2z"/>
+    <path d="M9 26l46-3v7l-45 2z"/>
+    <path d="M26 29l7 2Q24 47 9 51l-2-4Q20 38 26 29Z"/>
+    <path d="M36 28Q43 38 58 44l-6 7Q41 45 31 31Z"/>
+  </g>
+</svg>

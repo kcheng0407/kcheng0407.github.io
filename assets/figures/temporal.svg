@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 104">
+  <title>Two transaction histories leading to one event</title>
+  <rect width="176" height="104" fill="#f0f4fc"/>
+  <g stroke-linejoin="round" stroke-linecap="round" fill="none">
+    <path stroke="#bdcbe4" stroke-dasharray="3 4" d="M24 12v65M52 12v65M80 12v65M108 12v65"/>
+    <path stroke="#91afe3" stroke-width="1.8" d="M14 31H108Q123 31 132 44L140 52"/>
+    <path stroke="#6cbab6" stroke-width="1.8" d="M14 70H108Q123 70 132 58L140 52"/>
+    <path stroke="#8497b0" d="M15 88H158l-4-3m4 3-4 3"/>
+    <g fill="#4576c3" stroke="#fff" stroke-width="1.5">
+      <circle cx="24" cy="31" r="5" opacity=".4"/><circle cx="52" cy="31" r="6" opacity=".65"/>
+      <circle cx="80" cy="31" r="7"/><circle cx="108" cy="31" r="8"/>
+    </g>
+    <g fill="#239691" stroke="#fff" stroke-width="1.5">
+      <circle cx="24" cy="70" r="5" opacity=".4"/><circle cx="80" cy="70" r="7"/>
+      <circle cx="108" cy="70" r="8"/>
+    </g>
+    <rect x="133" y="40" width="22" height="22" rx="4" transform="rotate(45 144 51)" fill="#fff" stroke="#274975" stroke-width="2"/>
+    <circle cx="144" cy="51" r="5" fill="#274975"/>
+  </g>
+</svg>

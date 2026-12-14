@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 104">
+  <title>Clinical measurements over time and their individual contributions to a risk score</title>
+  <rect width="176" height="104" fill="#f2f6fc"/>
+  <g stroke="#d9e1ef" stroke-dasharray="3 3">
+    <path d="M16 14v78M40 14v78M64 14v78M88 14v78M112 14v78M136 14v78M160 14v78"/>
+  </g>
+  <path d="m16 33 13-1 11-6 14 9 10-4 9 1 7 13 8-32 7 23 17-5 11-6 13 9 10 1 14-8" stroke="#326498" stroke-width="2" stroke-linejoin="round" fill="none"/>
+  <g fill="#326498">
+    <circle cx="16" cy="33" r="3"/><circle cx="40" cy="26" r="3"/><circle cx="88" cy="13" r="3"/>
+    <circle cx="112" cy="31" r="3"/><circle cx="160" cy="27" r="3"/>
+  </g>
+  <g stroke-width="9" stroke-linecap="round" stroke="#c8d6e8">
+    <path d="M15 56h3m20 0h4m18 0h4m47 0h4m42 0h4M15 71h4m40 0h4m70 0h4M36 86h4m44 0h4m23 0h4m42 0h4"/>
+    <path stroke="#628bc2" d="M133 56h4M36 71h4M15 86h4M111 71h4"/>
+    <path stroke="#edaa89" d="M84 71h4m69 0h4M59 86h4"/>
+    <path stroke="#d56c58" d="M84 56h4M133 86h4"/>
+  </g>
+</svg>
